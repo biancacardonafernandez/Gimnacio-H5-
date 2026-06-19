@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" role="img" aria-labelledby="title desc">
+  <title id="title">Entrenamiento de fuerza</title>
+  <desc id="desc">Barra con discos en una sala oscura de gimnasio.</desc>
+  <rect width="420" height="260" fill="#111"/>
+  <path d="M0 188h420v72H0z" fill="#1a1a1a"/>
+  <circle cx="85" cy="125" r="52" fill="#262626" stroke="#f5c518" stroke-width="12"/>
+  <circle cx="335" cy="125" r="52" fill="#262626" stroke="#f5c518" stroke-width="12"/>
+  <path d="M80 114h260v22H80z" fill="#f5c518"/>
+  <path d="M170 138h80v46h-80z" fill="#333"/>
+  <path d="M138 184h144v18H138z" fill="#555"/>
+</svg>

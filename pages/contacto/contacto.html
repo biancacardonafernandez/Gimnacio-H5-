@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta a H5 Fitness Club, revisa horarios y solicita información sobre planes de gimnasio con validación rápida.">
+  <meta name="theme-color" content="#0f0f0f">
+  <title>Contacto | H5 Fitness Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="css/contacto.css">
+  <script src="../../js/main.js" defer></script>
+  <script src="js/contacto.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="logo" href="../../index.html">H5<span>Fitness</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="main-menu" data-nav-menu>
+        <li><a href="../../index.html">Inicio</a></li>
+        <li><a href="../planes/planes.html">Planes</a></li>
+        <li><a href="../entrenadores/entrenadores.html">Entrenadores</a></li>
+        <li><a class="active" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Contacto</p>
+        <h1>Da el primer paso hoy</h1>
+        <p>Escríbenos y te ayudaremos a elegir el plan ideal para tu horario, nivel y objetivo.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contacto-title">
+      <div class="container contact-grid">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Información</p>
+          <h2 id="contacto-title">Visítanos</h2>
+          <ul class="contact-list">
+            <li><strong>Dirección:</strong> Av. Principal 245, Ciudad</li>
+            <li><strong>Teléfono:</strong> <a href="tel:+59170000000">+591 70000000</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@h5fitness.com">info@h5fitness.com</a></li>
+          </ul>
+          <h3>Horarios</h3>
+          <ul class="schedule">
+            <li><span>Lunes a viernes</span><strong>05:30 - 22:00</strong></li>
+            <li><span>Sábados</span><strong>07:00 - 18:00</strong></li>
+            <li><span>Domingos</span><strong>08:00 - 13:00</strong></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Nombre completo</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="3">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="form-row">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="form-row">
+            <label for="phone">Teléfono</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            <p class="error" id="phone-error"></p>
+          </div>
+          <div class="form-row">
+            <label for="plan">Plan de interés</label>
+            <select id="plan" name="plan" required>
+              <option value="">Selecciona un plan</option>
+              <option value="Básico">Básico</option>
+              <option value="Premium">Premium</option>
+              <option value="Elite">Elite</option>
+            </select>
+            <p class="error" id="plan-error"></p>
+          </div>
+          <div class="form-row">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+          <p class="success" id="form-success" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="logo footer-logo" href="../../index.html">H5<span>Fitness</span></a><p>Estamos listos para ayudarte a empezar.</p></div>
+      <div><h2>Enlaces</h2><ul><li><a href="../../index.html">Inicio</a></li><li><a href="../planes/planes.html">Planes</a></li><li><a href="../entrenadores/entrenadores.html">Entrenadores</a></li></ul></div>
+      <div><h2>Contacto</h2><address>Av. America y Libertador<br><a href="mailto:info@h5fitness.com">info@h5fitness.com</a></address></div>
+    </div>
+    <p class="copyright">© 2026 H5 Fitness Club. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

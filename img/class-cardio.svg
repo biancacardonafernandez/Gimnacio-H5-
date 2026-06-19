@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" role="img" aria-labelledby="title desc">
+  <title id="title">Zona de cardio</title>
+  <desc id="desc">Caminadoras y paneles luminosos en zona de cardio.</desc>
+  <rect width="420" height="260" fill="#101010"/>
+  <path d="M0 185h420v75H0z" fill="#1a1a1a"/>
+  <path d="M78 70h92v70H78zM250 70h92v70h-92z" fill="#252525" stroke="#f5c518" stroke-width="6"/>
+  <path d="M70 172h120M242 172h120" stroke="#f5c518" stroke-width="14" stroke-linecap="round"/>
+  <path d="M94 140l-28 60M154 140l28 60M266 140l-28 60M326 140l28 60" stroke="#555" stroke-width="9" stroke-linecap="round"/>
+  <path d="M98 94h52M270 94h52" stroke="#f5c518" stroke-width="8" stroke-linecap="round"/>
+</svg>

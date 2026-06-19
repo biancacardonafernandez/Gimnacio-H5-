@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ana Rojas</title>
+  <desc id="desc">Retrato ilustrado de entrenadora de fuerza.</desc>
+  <rect width="420" height="420" fill="#101010"/>
+  <circle cx="315" cy="88" r="74" fill="#f5c518" opacity=".18"/>
+  <path d="M96 350c18-78 64-116 114-116s96 38 114 116" fill="#f5c518"/>
+  <circle cx="210" cy="154" r="72" fill="#d9b08c"/>
+  <path d="M130 156c7-72 45-106 92-106 60 0 82 48 69 121-39-10-92-30-132-74-13 19-22 39-29 59z" fill="#2d201a"/>
+  <path d="M157 350h106l-18-86h-70z" fill="#1a1a1a"/>
+  <path d="M170 170h12M238 170h12" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <path d="M184 204c18 14 36 14 54 0" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,53 @@
+.trainers-grid {
+  /* Cuadrícula adaptable para el equipo de entrenadores. */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.trainer-card {
+  overflow: hidden;
+}
+
+.trainer-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: #101010;
+}
+
+.trainer-info {
+  padding: 22px;
+}
+
+.specialty {
+  margin-bottom: 10px;
+  color: var(--yellow);
+  font-weight: 800;
+}
+
+.trainer-info p:last-child {
+  color: var(--muted);
+}
+
+.trainer-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.trainer-card:hover,
+.trainer-card.is-active {
+  border-color: var(--yellow);
+  transform: translateY(-4px);
+}
+
+@media (max-width: 1020px) {
+  .trainers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .trainers-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">Luis Molina</title>
+  <desc id="desc">Retrato ilustrado de coach de rendimiento.</desc>
+  <rect width="420" height="420" fill="#111"/>
+  <circle cx="108" cy="88" r="66" fill="#f5c518" opacity=".18"/>
+  <circle cx="210" cy="152" r="72" fill="#b97855"/>
+  <path d="M142 140c2-58 38-90 86-86 41 3 69 34 67 88-49-14-93-19-153-2z" fill="#1b1b1b"/>
+  <path d="M88 350c21-73 68-110 122-110s101 37 122 110" fill="#f5c518"/>
+  <path d="M154 350h112l-20-84h-72z" fill="#1f1f1f"/>
+  <path d="M170 172h12M238 172h12" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+  <path d="M184 204c17 12 35 12 52 0" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+</svg>

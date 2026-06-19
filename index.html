@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gimnasio moderno con planes flexibles, entrenadores certificados, clases funcionales y espacios de alto rendimiento.">
+  <meta name="theme-color" content="#0f0f0f">
+  <title>H5 Fitness Club | Gimnasio moderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="logo" href="index.html" aria-label="H5 Fitness Club inicio">H5<span>Fitness</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="main-menu" data-nav-menu>
+        <li><a class="active" href="index.html">Inicio</a></li>
+        <li><a href="pages/planes/planes.html">Planes</a></li>
+        <li><a href="pages/entrenadores/entrenadores.html">Entrenadores</a></li>
+        <li><a href="pages/contacto/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Entrena mejor. Vive más fuerte.</p>
+          <h1>Construye tu mejor versión con entrenamiento real.</h1>
+          <p class="hero-text">Un gimnasio moderno con equipamiento profesional, clases dinámicas y acompañamiento experto para cada etapa de tu progreso.</p>
+          <a class="btn btn-primary" href="pages/planes/planes.html">Únete ahora</a>
+        </div>
+        <div class="hero-media reveal" aria-hidden="true">
+          <img src="img/hero-gym.svg" alt="" width="620" height="520" loading="lazy" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" aria-labelledby="beneficios-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Beneficios</p>
+          <h2 id="beneficios-title">Todo lo que necesitas para avanzar</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <span class="icon" aria-hidden="true">01</span>
+            <h3>Equipamiento moderno</h3>
+            <p>Máquinas de fuerza, zona funcional y cardio de alta calidad para entrenamientos completos.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="icon" aria-hidden="true">02</span>
+            <h3>Entrenadores certificados</h3>
+            <p>Guía profesional para mejorar técnica, constancia y resultados sin perder seguridad.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="icon" aria-hidden="true">03</span>
+            <h3>Horarios flexibles</h3>
+            <p>Entrena temprano, tarde o noche con opciones pensadas para rutinas exigentes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Estadísticas del gimnasio">
+      <div class="container stats-grid">
+        <div class="stat reveal">
+          <strong data-counter data-target="1200">0</strong>
+          <span>Miembros activos</span>
+        </div>
+        <div class="stat reveal">
+          <strong data-counter data-target="18">0</strong>
+          <span>Entrenadores</span>
+        </div>
+        <div class="stat reveal">
+          <strong data-counter data-target="9">0</strong>
+          <span>Años de experiencia</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" aria-labelledby="testimonios-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonios</p>
+          <h2 id="testimonios-title">Resultados que se sienten</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial reveal">
+            <p>"El seguimiento de los entrenadores cambió por completo mi forma de entrenar."</p>
+            <cite>Mariana R.</cite>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p>"Ambiente limpio, motivador y con máquinas excelentes. Volví a ser constante."</p>
+            <cite>Carlos M.</cite>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p>"Las clases funcionales tienen energía, técnica y variedad. Nunca se vuelve repetitivo."</p>
+            <cite>Laura P.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section classes" aria-labelledby="clases-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Clases</p>
+          <h2 id="clases-title">Entrena con intención</h2>
+        </div>
+        <div class="class-grid">
+          <article class="class-card reveal">
+            <img src="img/class-strength.svg" alt="Entrenamiento de fuerza con pesas" width="420" height="260" loading="lazy">
+            <div>
+              <h3>Fuerza</h3>
+              <p>Sesiones enfocadas en técnica, potencia y progresión muscular.</p>
+            </div>
+          </article>
+          <article class="class-card reveal">
+            <img src="img/class-functional.svg" alt="Clase funcional de alta intensidad" width="420" height="260" loading="lazy">
+            <div>
+              <h3>Funcional</h3>
+              <p>Movimientos completos para resistencia, coordinación y agilidad.</p>
+            </div>
+          </article>
+          <article class="class-card reveal">
+            <img src="img/class-cardio.svg" alt="Zona de cardio moderno" width="420" height="260" loading="lazy">
+            <div>
+              <h3>Cardio</h3>
+              <p>Rutinas eficientes para mejorar condición física y energía diaria.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html">H5<span>Fitness</span></a>
+        <p>Entrenamiento moderno, atención cercana y espacios diseñados para progresar.</p>
+      </div>
+      <div>
+        <h2>Enlaces</h2>
+        <ul>
+          <li><a href="pages/planes/planes.html">Planes</a></li>
+          <li><a href="pages/entrenadores/entrenadores.html">Entrenadores</a></li>
+          <li><a href="pages/contacto/contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <address>
+          Av. America y libertador<br>
+          Tel: <a href="tel:+59176491415">+591 76491415</a><br>
+          <a href="mailto:info@h5fitness.com">info@h5fitness.com</a>
+        </address>
+      </div>
+    </div>
+    <p class="copyright">© 2026 H5 Fitness Club. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

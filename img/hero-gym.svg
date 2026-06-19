@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="520" viewBox="0 0 620 520" role="img" aria-labelledby="title desc">
+  <title id="title">Interior de gimnasio moderno</title>
+  <desc id="desc">Zona de entrenamiento con pesas, banca y luz amarilla deportiva.</desc>
+  <rect width="620" height="520" fill="#111"/>
+  <path d="M0 390h620v130H0z" fill="#1a1a1a"/>
+  <path d="M0 0h620v95H0z" fill="#171717"/>
+  <path d="M80 95h60v295H80zM480 95h60v295h-60z" fill="#222"/>
+  <path d="M35 390h550" stroke="#f5c518" stroke-width="5"/>
+  <circle cx="468" cy="145" r="74" fill="#f5c518" opacity=".16"/>
+  <path d="M138 285h236v26H138z" fill="#f5c518"/>
+  <path d="M172 311h28v76h-28zM326 311h28v76h-28z" fill="#555"/>
+  <path d="M118 255h44v108h-44zM360 255h44v108h-44z" fill="#2a2a2a"/>
+  <path d="M96 232h34v145H96zM392 232h34v145h-34z" fill="#3a3a3a"/>
+  <path d="M128 215h268v22H128z" fill="#f5c518"/>
+  <circle cx="126" cy="226" r="44" fill="#2a2a2a" stroke="#f5c518" stroke-width="10"/>
+  <circle cx="398" cy="226" r="44" fill="#2a2a2a" stroke="#f5c518" stroke-width="10"/>
+  <path d="M456 240h42v146h-42zM514 210h42v176h-42z" fill="#242424"/>
+  <path d="M466 240h22v146h-22zM524 210h22v176h-22z" fill="#f5c518" opacity=".7"/>
+  <path d="M76 430c100-34 188-34 264 0s154 34 236 0" fill="none" stroke="#2a2a2a" stroke-width="18"/>
+</svg>
